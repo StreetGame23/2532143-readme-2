@@ -17,6 +17,9 @@
     },
     {
       "path": "./apps/feed"
+    },
+    {
+      "path": "./shared/libs/app/types"
     }
   ]
 }
