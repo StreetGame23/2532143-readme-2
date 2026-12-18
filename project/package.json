@@ -48,6 +48,7 @@
     "apps/*",
     "shared/libs/app",
     "shared/libs/app/types",
-    "shared/app/types"
+    "shared/app/types",
+    "shared/helpers"
   ]
 }
