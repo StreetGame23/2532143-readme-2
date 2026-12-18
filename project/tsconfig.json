@@ -23,6 +23,9 @@
     },
     {
       "path": "./shared/helpers"
+    },
+    {
+      "path": "./shared/core"
     }
   ]
 }
