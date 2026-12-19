@@ -1,5 +1,7 @@
 import { AuthUser } from '@project/types';
 import { Entity } from '@project/core';
+import { genSalt, hash } from 'bcrypt';
+import { SALT_ROUNDS } from './blog-user.constant';
 
 export class BlogUserEntity implements AuthUser, Entity<string> {
   public id?: string;
@@ -32,5 +34,11 @@ export class BlogUserEntity implements AuthUser, Entity<string> {
     this.firstName = data.firstName;
     this.lastName = data.lastName;
     this.passwordHash = data.passwordHash;
+  }
+
+  public async setPassword(password: string): Promise<BlogUserEntity> {
+    const salt = await genSalt(SALT_ROUNDS);
+    this.passwordHash = await hash(password, salt);
+    return this;
   }
 }
