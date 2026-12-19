@@ -46,8 +46,6 @@
   "packageManager": "npm@11.16.0",
   "workspaces": [
     "apps/*",
-    "shared/libs/app",
-    "shared/libs/app/types",
     "shared/app/types",
     "shared/helpers",
     "shared/core"
