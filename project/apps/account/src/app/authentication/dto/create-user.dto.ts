@@ -11,17 +11,23 @@ export class CreateUserDto {
     description: 'User first name',
     example: 'Keks',
   })
-  public firstname: string;
+  public firstName: string;
 
   @ApiProperty({
     description: 'User last name',
     example: 'Ivanov'
   })
-  public lastname: string;
+  public lastName: string;
 
   @ApiProperty({
     description: 'User password',
     example: '123456'
   })
   public password: string;
+
+  @ApiProperty({
+    description: 'User avatar',
+    example: 'https://example.com/avatar.png'
+  })
+  public avatar: string;
 }

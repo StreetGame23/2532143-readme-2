@@ -28,12 +28,12 @@ export class UserRdo {
     example: 'Keks'
   })
   @Expose()
-  public firstname: string;
+  public firstName: string;
 
   @ApiProperty({
     description: 'User last name',
     example: 'Keks'
   })
   @Expose()
-  public lastname: string;
+  public lastName: string;
 }

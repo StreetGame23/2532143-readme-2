@@ -9,6 +9,7 @@ export class BlogUserEntity implements AuthUser, Entity<string> {
   public firstName: string;
   public lastName: string;
   public passwordHash: string;
+  public avatar: string;
 
   constructor(user: AuthUser) {
     this.id = user.id;
@@ -16,6 +17,7 @@ export class BlogUserEntity implements AuthUser, Entity<string> {
     this.firstName = user.firstName;
     this.lastName = user.lastName;
     this.passwordHash = user.passwordHash;
+    this.avatar = user.avatar;
   }
 
   public toPOJO() {
@@ -25,6 +27,7 @@ export class BlogUserEntity implements AuthUser, Entity<string> {
       firstName: this.firstName,
       lastName: this.lastName,
       passwordHash: this.passwordHash,
+      avatar: this.avatar,
     };
   }
 
@@ -34,6 +37,7 @@ export class BlogUserEntity implements AuthUser, Entity<string> {
     this.firstName = data.firstName;
     this.lastName = data.lastName;
     this.passwordHash = data.passwordHash;
+    this.avatar = data.avatar;
   }
 
   public async setPassword(password: string): Promise<BlogUserEntity> {
